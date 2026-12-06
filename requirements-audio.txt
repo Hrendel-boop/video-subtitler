@@ -1,0 +1,7 @@
+﻿fastapi==0.165.2
+uvicorn==0.55.0
+python-multipart==0.0.34
+numpy==2.5.4
+soundfile==0.14.0
+panns-inference==0.1.1
+openai-whisper==20250625
